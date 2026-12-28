@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220">
+  <defs><clipPath id="c"><rect width="880" height="220" rx="20"/></clipPath></defs>
+  <g clip-path="url(#c)">
+  <rect width="880" height="220" rx="20" fill="#161618"/>
+  <circle cx="790" cy="70" r="90" fill="#e0a67f" opacity=".10"/>
+  <circle cx="830" cy="150" r="55" fill="#e0a67f" opacity=".08"/>
+  </g>
+  <text x="56" y="98" fill="#8e8b85" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" letter-spacing="1">hej, I'm</text>
+  <text x="54" y="146" fill="#f2f1ee" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="46" font-weight="600" letter-spacing="-1">Muhammad Ashir</text>
+  <circle cx="61" cy="178" r="4" fill="#e0a67f"/>
+  <text x="74" y="183" fill="#8e8b85" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16">full-stack developer · Stockholm</text>
+</svg>
