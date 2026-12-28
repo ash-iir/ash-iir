@@ -2,7 +2,8 @@
 
 <br>
 
-I build products end to end, from the database to the live server, and keep them running after launch. After hours I'm usually in `adb shell`, rooting phones and writing KernelSU and LSPosed modules.
+I ship production software for Swedish businesses: legal AI, bookkeeping and taxi dispatch.<br>
+On the side, I build root tools for Android, from KernelSU modules to a Rust ad blocker.
 
 ## 🚀 Things I've built
 
